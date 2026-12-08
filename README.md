@@ -1,8 +1,10 @@
 # Best AI Shorts Formula — Lock Hook, Caption & Retention
 
-![License: MIT](https://img.shields.io/github/license/Gyokuen01/ai-shorts-formula-hook-caption-retention)
-![Last commit](https://img.shields.io/github/last-commit/Gyokuen01/ai-shorts-formula-hook-caption-retention)
-![Repo size](https://img.shields.io/github/repo-size/Gyokuen01/ai-shorts-formula-hook-caption-retention)
+[![Competition](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703.svg)](https://make.fun/c/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![Rank](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/Gyokuen01/ai-shorts-formula-hook-caption-retention/rank.svg)](https://make.fun/c/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![Reward](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/Gyokuen01/ai-shorts-formula-hook-caption-retention/reward.svg)](https://make.fun/c/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+
+Entry for [Best AI Shorts Formula — Lock Hook, Caption & Retention](https://make.fun/c/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703) on make.fun.
 
 A compact, repeatable formula for making AI Shorts (60 seconds or under)
 that another creator can rerun tomorrow — entered in the make.fun
